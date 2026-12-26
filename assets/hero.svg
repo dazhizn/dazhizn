@@ -3,108 +3,243 @@
     <clipPath id="frame">
       <rect x="1" y="1" width="1198" height="298" rx="22"/>
     </clipPath>
+    <clipPath id="thumbClip">
+      <rect x="1038" y="46" width="42" height="42" rx="8"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#27221D"/>
+      <stop offset=".55" stop-color="#201C18"/>
+      <stop offset="1" stop-color="#191613"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#B97945" stop-opacity=".32"/>
+      <stop offset=".55" stop-color="#8A5430" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#8A5430" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6E4A30" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#6E4A30" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset=".6" stop-color="#F6EFE3"/>
+      <stop offset="1" stop-color="#E4D7C4"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE7CE" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFE7CE" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#FFE7CE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#352D26"/>
+      <stop offset="1" stop-color="#241F1B"/>
+    </linearGradient>
+    <linearGradient id="thumb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2C79E"/>
+      <stop offset=".55" stop-color="#C98A5A"/>
+      <stop offset="1" stop-color="#8E532E"/>
+    </linearGradient>
+    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="940" y1="150" x2="1040" y2="222">
+      <stop offset="0" stop-color="#E0A273" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#E0A273" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#E5A574" stop-opacity=".55"/>
+      <stop offset=".55" stop-color="#C98A5A" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#C98A5A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreFill" cx=".38" cy=".32" r=".75">
+      <stop offset="0" stop-color="#FFF0DC"/>
+      <stop offset=".38" stop-color="#E2A679"/>
+      <stop offset=".78" stop-color="#B26B3E"/>
+      <stop offset="1" stop-color="#7C4525"/>
+    </radialGradient>
+    <linearGradient id="lineG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4C4136" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#6B5A49" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#8A7460" stop-opacity=".45"/>
+    </linearGradient>
+
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#FFFFFF" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".9"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="300" fill="url(#gridFade)"/>
+    </mask>
+
+    <mask id="vensMask">
+      <text x="64" y="196" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="146" font-weight="800" letter-spacing="-3" fill="#FFFFFF">VENS</text>
+    </mask>
   </defs>
 
   <style>
-    .flow{fill:none;stroke:#C98A5A;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:10 90;animation:flow 5.2s linear infinite}
-    .f2{animation-duration:6.4s;animation-delay:-1.8s}
-    .f3{animation-duration:5.8s;animation-delay:-3.1s}
-    .f4{animation-duration:6.8s;animation-delay:-0.7s}
-    .f5{animation-duration:5s;animation-delay:-2.4s}
+    .flow{fill:none;stroke:#E0A273;stroke-width:1.7;stroke-linecap:round;stroke-dasharray:9 91;animation:flow 4.8s linear infinite}
+    .f2{animation-duration:6s;animation-delay:-2.1s}
+    .f3{animation-duration:5.4s;animation-delay:-3.4s}
     @keyframes flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
-    .float{animation:floaty 5.4s ease-in-out infinite}
-    .fa{animation-duration:5.4s}
-    .fb{animation-duration:6.4s;animation-delay:-1.6s}
-    .fc{animation-duration:4.9s;animation-delay:-3s}
+    .float{animation:floaty 5.6s ease-in-out infinite}
+    .fb{animation-duration:6.8s;animation-delay:-1.9s}
+    .fc{animation-duration:5.1s;animation-delay:-3.2s}
     @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-    .ping{transform-box:fill-box;transform-origin:center;animation:ping 2.8s ease-out infinite}
-    @keyframes ping{0%{transform:scale(1);opacity:.75}70%{transform:scale(2.2);opacity:0}100%{transform:scale(2.2);opacity:0}}
-    .core{animation:breathe 2.8s ease-in-out infinite}
-    @keyframes breathe{0%,100%{opacity:1}50%{opacity:.5}}
-    .orbit{transform-origin:158px 100px;animation:spin 24s linear infinite}
+    .spin{transform-box:view-box;transform-origin:940px 150px;animation:spin 46s linear infinite}
+    .spinRev{animation:spinRev 72s linear infinite}
+    .spinFast{animation-duration:15s}
+    .spinSlow{animation-duration:110s}
     @keyframes spin{to{transform:rotate(360deg)}}
-    .p{opacity:0;animation:rise 8s ease-in-out infinite}
-    .p1{animation-duration:7.4s;animation-delay:-1.5s}
-    .p2{animation-duration:9.2s;animation-delay:-4.2s}
-    .p3{animation-duration:8.1s;animation-delay:-6.6s}
-    @keyframes rise{0%{transform:translate(0,0);opacity:0}18%{opacity:.75}55%{transform:translate(6px,-60px);opacity:.9}82%{opacity:.25}100%{transform:translate(-4px,-120px);opacity:0}}
-    @media (prefers-reduced-motion: reduce){.flow,.float,.ping,.core,.orbit,.p{animation:none}.p{opacity:0}}
+    @keyframes spinRev{to{transform:rotate(-360deg)}}
+    .ping{transform-box:fill-box;transform-origin:center;animation:ping 3s ease-out infinite}
+    @keyframes ping{0%{transform:scale(1);opacity:.7}72%{transform:scale(2.3);opacity:0}100%{transform:scale(2.3);opacity:0}}
+    .core{animation:breathe 3s ease-in-out infinite}
+    @keyframes breathe{0%,100%{opacity:1}50%{opacity:.62}}
+    .tw{animation:twinkle 4.6s ease-in-out infinite}
+    .t2{animation-duration:5.8s;animation-delay:-1.8s}
+    .t3{animation-duration:4s;animation-delay:-3s}
+    .t4{animation-duration:6.4s;animation-delay:-2.4s}
+    @keyframes twinkle{0%,100%{opacity:.18}50%{opacity:.85}}
+    .sheen{animation:sheen 8s cubic-bezier(.4,0,.2,1) infinite}
+    @keyframes sheen{0%{transform:translateX(0)}50%{transform:translateX(1180px)}100%{transform:translateX(1180px)}}
+    .dot{animation:blink 2.4s ease-in-out infinite}
+    .d2{animation-delay:-.8s}
+    .d3{animation-delay:-1.6s}
+    @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+    @media (prefers-reduced-motion: reduce){
+      .flow,.float,.spin,.spinRev,.ping,.core,.tw,.sheen,.dot{animation:none}
+      .sheen{opacity:0}
+    }
   </style>
 
   <g clip-path="url(#frame)">
-    <rect width="1200" height="300" fill="#221F1C"/>
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#glowL)" transform="translate(-120 60)"/>
+    <ellipse cx="958" cy="138" rx="330" ry="230" fill="url(#glowR)"/>
+    <rect width="1200" height="300" fill="url(#grid)" mask="url(#gridMask)" opacity=".85"/>
 
-    <g font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Helvetica Neue', Arial, sans-serif">
-      <text x="76" y="66" font-size="16" font-weight="700" letter-spacing="5.5" fill="#C98A5A">JXG · 觉醒谷 — INDEPENDENT AI STUDIO</text>
-      <text x="68" y="180" font-size="138" font-weight="800" letter-spacing="-3" fill="#F8F4ED">VENS</text>
-      <text x="76" y="228" font-size="25" font-weight="600" letter-spacing="9" fill="#D8A87E">AI PRODUCT BUILDER</text>
+    <rect x="16" y="16" width="1168" height="268" rx="15" fill="none" stroke="#3A332C" stroke-width="1"/>
+
+    <g font-family="'Inter', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif">
+      <rect x="72" y="47" width="28" height="2.5" rx="1.25" fill="#C98A5A"/>
+      <text x="72" y="73" font-size="14.5" font-weight="700" letter-spacing="4.6" fill="#D8A87E">JXG · 觉醒谷 — INDEPENDENT AI STUDIO</text>
+
+      <text x="64" y="196" font-size="146" font-weight="800" letter-spacing="-3" fill="url(#ivory)">VENS</text>
+      <g mask="url(#vensMask)">
+        <g transform="translate(190 0) skewX(-20)">
+          <rect class="sheen" x="-720" y="56" width="170" height="168" fill="url(#sheen)"/>
+        </g>
+      </g>
+
+      <text x="70" y="237" font-size="23" font-weight="600" letter-spacing="8.4" fill="#D8A87E">AI PRODUCT BUILDER</text>
+      <text x="71" y="266" font-size="10.5" font-weight="500" letter-spacing="2.5" fill="#93826F">AI AGENTS  ·  DEV TOOLS  ·  DIGITAL PRODUCTS</text>
     </g>
-    <rect x="76" y="250" width="56" height="3" rx="1.5" fill="#C98A5A"/>
 
-    <g transform="translate(842 48) scale(1.02)">
-      <g fill="none" stroke="#6A5D50" stroke-width="1.2">
-        <circle cx="158" cy="100" r="76" opacity=".55"/>
-        <circle cx="158" cy="100" r="48" opacity=".35"/>
+    <g>
+      <!-- backdrop arcs -->
+      <circle cx="940" cy="150" r="146" fill="none" stroke="#332C25" stroke-width="1"/>
+      <path d="M1012 44 A146 146 0 0 1 1072 102" fill="none" stroke="#8E6A4D" stroke-width="1.4" stroke-linecap="round" opacity=".65"/>
+
+      <!-- dial -->
+      <circle cx="940" cy="150" r="122" fill="none" stroke="#453B32" stroke-width="1.2"/>
+      <g class="spin spinSlow">
+        <circle cx="940" cy="150" r="122" fill="none" stroke="#6F5E4E" stroke-width="5" stroke-dasharray="2 19.3" opacity=".7"/>
+        <circle cx="940" cy="150" r="122" fill="none" stroke="#C98A5A" stroke-width="8" stroke-dasharray="2.4 61.5" opacity=".65"/>
       </g>
-      <g fill="none" stroke="#8A7868" stroke-width="1.4" stroke-linecap="round">
-        <path d="M74 82 C 104 82 114 46 146 46"/>
-        <path d="M42 104 C 46 142 76 170 114 172"/>
-        <path d="M208 44 C 242 62 258 82 262 104"/>
-        <path d="M204 172 C 238 164 262 146 272 128"/>
-        <path d="M160 100 C 190 100 218 98 246 100"/>
+      <g class="spin spinRev">
+        <circle cx="940" cy="150" r="86" fill="none" stroke="#C98A5A" stroke-width="1.2" stroke-dasharray="1 9" opacity=".45"/>
+        <circle cx="1026" cy="150" r="3.2" fill="#F0C8A2"/>
+        <circle cx="878" cy="150" r="2.2" fill="#8E7B68"/>
+      </g>
+      <g class="spin spinFast">
+        <path d="M940 150 L1062 150 A122 122 0 0 1 1028 244 Z" fill="url(#sweep)"/>
+      </g>
+      <g class="spin spinRev">
+        <circle cx="940" cy="150" r="56" fill="none" stroke="#8B7C6D" stroke-width="1" stroke-dasharray="14 9" opacity=".4"/>
+      </g>
+      <circle cx="940" cy="150" r="33" fill="none" stroke="#C98A5A" stroke-width="1.4" opacity=".9"/>
+      <circle class="ping" cx="940" cy="150" r="33" fill="none" stroke="#C98A5A" stroke-width="1.3"/>
+      <circle cx="940" cy="150" r="58" fill="url(#coreGlow)"/>
+      <circle class="core" cx="940" cy="150" r="22" fill="url(#coreFill)"/>
+      <ellipse cx="934" cy="142" rx="8" ry="5" fill="#FFF6EA" opacity=".55"/>
+
+      <!-- connectors -->
+      <g fill="none" stroke="url(#lineG)" stroke-width="1.3" stroke-linecap="round">
+        <path d="M824 76 C 852 76 862 102 888 118"/>
+        <path d="M1026 92 C 1002 92 990 112 972 124"/>
+        <path d="M862 210 C 892 200 906 182 916 168"/>
       </g>
       <g>
-        <path class="flow f1" pathLength="100" d="M74 82 C 104 82 114 46 146 46"/>
-        <path class="flow f2" pathLength="100" d="M42 104 C 46 142 76 170 114 172"/>
-        <path class="flow f3" pathLength="100" d="M208 44 C 242 62 258 82 262 104"/>
-        <path class="flow f4" pathLength="100" d="M204 172 C 238 164 262 146 272 128"/>
-        <path class="flow f5" pathLength="100" d="M160 100 C 190 100 218 98 246 100"/>
+        <path class="flow" pathLength="100" d="M824 76 C 852 76 862 102 888 118"/>
+        <path class="flow f2" pathLength="100" d="M1026 92 C 1002 92 990 112 972 124"/>
+        <path class="flow f3" pathLength="100" d="M862 210 C 892 200 906 182 916 168"/>
       </g>
 
-      <g class="orbit">
-        <circle cx="206" cy="100" r="2.2" fill="#D8A87E"/>
+      <!-- card: agent -->
+      <g class="float">
+        <rect x="666" y="46" width="158" height="68" rx="13" fill="#13100D" opacity=".55"/>
+        <rect x="666" y="42" width="158" height="68" rx="13" fill="url(#glass)" stroke="#4E4338" stroke-width="1.2"/>
+        <circle cx="683" cy="58" r="2.3" fill="#C98A5A"/>
+        <circle cx="693" cy="58" r="2.3" fill="#7C6C5C"/>
+        <circle cx="703" cy="58" r="2.3" fill="#54483D"/>
+        <text x="716" y="61.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1.4" fill="#93826F">agent</text>
+        <circle class="dot" cx="770" cy="58.5" r="1.8" fill="#D8A87E"/>
+        <circle class="dot d2" cx="777" cy="58.5" r="1.8" fill="#D8A87E"/>
+        <circle class="dot d3" cx="784" cy="58.5" r="1.8" fill="#D8A87E"/>
+        <rect x="680" y="73" width="62" height="4" rx="2" fill="#D8A87E"/>
+        <rect x="680" y="84" width="108" height="3" rx="1.5" fill="#5C5044"/>
+        <rect x="680" y="93" width="82" height="3" rx="1.5" fill="#463C33"/>
       </g>
 
-      <g>
-        <g class="float fa">
-          <rect x="76" y="62" width="72" height="38" rx="9" fill="#2F2A25" stroke="#5A4F45" stroke-width="1.2"/>
-          <rect x="88" y="74" width="28" height="4" rx="2" fill="#C98A5A"/>
-          <rect x="88" y="84" width="42" height="3" rx="1.5" fill="#6A5D50"/>
+      <!-- card: generated asset -->
+      <g class="float fb">
+        <rect x="1026" y="38" width="130" height="88" rx="13" fill="#13100D" opacity=".55"/>
+        <rect x="1026" y="34" width="130" height="88" rx="13" fill="url(#glass)" stroke="#4E4338" stroke-width="1.2"/>
+        <rect x="1038" y="46" width="42" height="42" rx="8" fill="url(#thumb)"/>
+        <g clip-path="url(#thumbClip)">
+          <circle cx="1067" cy="58" r="5" fill="#FFF1DF" opacity=".85"/>
+          <path d="M1036 88 L1051 68 L1061 78 L1071 65 L1082 77 L1082 90 L1036 90 Z" fill="#6B3F25" opacity=".6"/>
+          <path d="M1036 88 L1048 76 L1056 83 L1062 79 L1070 88 Z" fill="#402414" opacity=".55"/>
         </g>
+        <rect x="1088" y="50" width="52" height="4" rx="2" fill="#EEE4D6"/>
+        <rect x="1088" y="61" width="34" height="3" rx="1.5" fill="#C98A5A"/>
+        <rect x="1088" y="72" width="46" height="3" rx="1.5" fill="#5C5044"/>
+        <text x="1038" y="108" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.2" fill="#93826F">generated asset</text>
+      </g>
 
-        <g class="float fb">
-          <rect x="196" y="28" width="66" height="30" rx="8" fill="#A9673F"/>
-          <rect x="208" y="38" width="30" height="4" rx="2" fill="#FBF3EB"/>
-          <rect x="208" y="47" width="20" height="3" rx="1.5" fill="#E2B48F"/>
-        </g>
+      <!-- card: content -->
+      <g class="float fc">
+        <rect x="722" y="216" width="150" height="56" rx="12" fill="#13100D" opacity=".55"/>
+        <rect x="722" y="212" width="150" height="56" rx="12" fill="url(#glass)" stroke="#4E4338" stroke-width="1.2"/>
+        <rect x="736" y="225" width="17" height="17" rx="4" fill="none" stroke="#C98A5A" stroke-width="1.3"/>
+        <rect x="740" y="230" width="9" height="1.8" rx=".9" fill="#C98A5A"/>
+        <rect x="740" y="235" width="6" height="1.8" rx=".9" fill="#8E7B68"/>
+        <rect x="763" y="226" width="64" height="4" rx="2" fill="#EEE4D6"/>
+        <rect x="763" y="237" width="92" height="3" rx="1.5" fill="#5C5044"/>
+        <circle cx="850" cy="241" r="7" fill="none" stroke="#C98A5A" stroke-width="1.2" opacity=".8"/>
+        <path d="M846.8 241.2 l2.2 2.3 4-4.8" fill="none" stroke="#E5B082" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
 
-        <g class="float fc">
-          <rect x="128" y="146" width="80" height="38" rx="9" fill="#2F2A25" stroke="#5A4F45" stroke-width="1.2"/>
-          <rect x="140" y="158" width="24" height="4" rx="2" fill="#E8DFD3"/>
-          <rect x="140" y="168" width="44" height="3" rx="1.5" fill="#6A5D50"/>
-        </g>
-
-        <circle class="ping" cx="266" cy="100" r="12" fill="none" stroke="#C98A5A" stroke-width="1.4"/>
-        <circle cx="266" cy="100" r="12" fill="#221F1C" stroke="#C98A5A" stroke-width="2"/>
-        <circle class="core" cx="266" cy="100" r="4" fill="#C98A5A"/>
-        <circle cx="200" cy="98" r="5" fill="#F8F4ED"/>
-        <circle cx="74" cy="82" r="3.5" fill="#8A7868"/>
-
-        <g class="p p1">
-          <circle cx="44" cy="182" r="1.8" fill="#C98A5A"/>
-          <circle cx="44" cy="182" r="3.8" fill="#C98A5A" opacity=".22"/>
-        </g>
-        <g class="p p2">
-          <circle cx="278" cy="176" r="1.4" fill="#D8A87E"/>
-          <circle cx="278" cy="176" r="3" fill="#D8A87E" opacity=".2"/>
-        </g>
-        <g class="p p3">
-          <circle cx="102" cy="118" r="1.6" fill="#C98A5A"/>
-          <circle cx="102" cy="118" r="3.2" fill="#C98A5A" opacity=".18"/>
-        </g>
+      <!-- sparks -->
+      <g fill="#D8A87E">
+        <circle class="tw" cx="884" cy="40" r="1.6"/>
+        <circle class="tw t2" cx="1096" cy="182" r="1.4"/>
+        <circle class="tw t3" cx="812" cy="152" r="1.3"/>
+        <circle class="tw t4" cx="990" cy="266" r="1.5"/>
+        <circle class="tw t2" cx="654" cy="132" r="1.2"/>
+        <circle class="tw t3" cx="1128" cy="128" r="1.2"/>
+      </g>
+      <g fill="#8E7B68" opacity=".55">
+        <circle cx="870" cy="262" r="1.1"/>
+        <circle cx="1078" cy="262" r="1.1"/>
+        <circle cx="626" cy="104" r="1.1"/>
+        <circle cx="884" cy="192" r="1.1"/>
       </g>
     </g>
   </g>
 
-  <rect x="1" y="1" width="1198" height="298" rx="22" fill="none" stroke="#35302B" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="none" stroke="#3D352E" stroke-width="2"/>
 </svg>
