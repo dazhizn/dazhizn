@@ -50,22 +50,8 @@ I use AI as a development partner: breaking product ideas into tasks, planning w
 
 ---
 
-### <sub>05</sub>&nbsp; GitHub stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dazhizn&hide_border=true&background=FAF7F2&border=E7E0D8&stroke=E7E0D8&ring=A9673F&fire=A9673F&currStreakNum=26221F&sideNums=26221F&currStreakLabel=A9673F&sideLabels=6E665F&dates=9A9188" alt="dazhizn GitHub streak stats: total contributions, current streak and longest streak" />
-</p>
-
-<p align="center"><sub>4 public repositories · 0 followers</sub></p>
-
----
-
-### <sub>06</sub>&nbsp; Featured projects
+### <sub>05</sub>&nbsp; Featured projects
 
 - **JXG GPT Image Creator** — Generate and edit images with GPT Image inside Obsidian.
 - **JXG Image Manager** — Organize vault images by category, keyword, and metadata.
 - **JXG WeChat Formatter** — Format WeChat articles, export knowledge cards, manage drafts.
-
----
-
-<p align="center"><sub><strong>JXG · 觉醒谷</strong> — Building useful things with AI.</sub></p>
