@@ -33,17 +33,17 @@ I turn hands-on operational experience into practical AI tools and digital produ
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-6b625b?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-6b625b?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-6b625b?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML_%26_CSS-6b625b?style=for-the-badge&logo=html5&logoColor=white" alt="HTML & CSS" />
-  <img src="https://img.shields.io/badge/Git-8a817c?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-8a817c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/esbuild-8a817c?style=for-the-badge&logo=esbuild&logoColor=white" alt="esbuild" />
-  <img src="https://img.shields.io/badge/ESLint-8a817c?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
-  <img src="https://img.shields.io/badge/Obsidian-3f3b38?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
-  <img src="https://img.shields.io/badge/Markdown-3f3b38?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/WeChat_Official_Account_API-3f3b38?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Official Account API" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/HTML_%26_CSS-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML & CSS" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/esbuild-FFCF00?style=for-the-badge&logo=esbuild&logoColor=black" alt="esbuild" />
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
+  <img src="https://img.shields.io/badge/Markdown-1F2328?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
+  <img src="https://img.shields.io/badge/WeChat_Official_Account_API-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Official Account API" />
 </p>
 
 ---
