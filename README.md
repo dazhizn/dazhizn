@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://fastly.jsdelivr.net/gh/dazhizn/dazhizn@main/assets/hero.svg" alt="VENS — AI Product Builder" width="100%" />
+  <img src="https://fastly.jsdelivr.net/gh/dazhizn/dazhizn@hero-v2/assets/hero.svg" alt="VENS — AI Product Builder" width="100%" />
 </p>
 
 ### Hi there 👋, I'm VENS
