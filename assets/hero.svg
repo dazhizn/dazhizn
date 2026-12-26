@@ -147,7 +147,6 @@
     <g>
       <!-- backdrop arcs -->
       <circle cx="940" cy="150" r="146" fill="none" stroke="#332C25" stroke-width="1"/>
-      <path d="M1012 44 A146 146 0 0 1 1072 102" fill="none" stroke="#8E6A4D" stroke-width="1.4" stroke-linecap="round" opacity=".65"/>
 
       <!-- dial -->
       <circle cx="940" cy="150" r="122" fill="none" stroke="#453B32" stroke-width="1.2"/>
