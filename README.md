@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://fastly.jsdelivr.net/gh/dazhizn/dazhizn@hero-v9/assets/hero.svg" alt="VENS — AI Product Builder" width="100%" />
+  <img src="https://fastly.jsdelivr.net/gh/dazhizn/dazhizn@hero-v10/assets/hero.svg" alt="VENS — AI Product Builder" width="100%" />
 </p>
 
 **AI Product Builder** — building AI-powered tools, digital products, and automation workflows.
