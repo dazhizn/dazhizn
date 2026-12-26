@@ -231,10 +231,8 @@
       <!-- sparks -->
       <g fill="#D8A87E">
         <circle class="tw" cx="884" cy="40" r="1.6"/>
-        <circle class="tw t4" cx="990" cy="266" r="1.5"/>
       </g>
       <g fill="#8E7B68" opacity=".55">
-        <circle cx="870" cy="262" r="1.1"/>
         <circle cx="884" cy="192" r="1.1"/>
       </g>
     </g>
