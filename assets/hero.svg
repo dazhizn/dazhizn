@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="VENS — AI Product Builder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9f7f4"/>
+      <stop offset="0.55" stop-color="#eee9e3"/>
+      <stop offset="1" stop-color="#e3ddd6"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#c3b9af"/>
+    </pattern>
+    <linearGradient id="dotFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.85"/>
+    </linearGradient>
+    <mask id="dotMask">
+      <rect width="1200" height="300" fill="url(#dotFade)"/>
+    </mask>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="298" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)" mask="url(#dotMask)"/>
+
+    <g fill="none" stroke="#d6cfc6" stroke-width="1.2">
+      <circle cx="962" cy="152" r="132"/>
+      <circle cx="962" cy="152" r="84"/>
+    </g>
+
+    <g fill="none" stroke="#b7ada3" stroke-width="1.6" stroke-linecap="round">
+      <path d="M876 103 C 906 103 918 71 950 71"/>
+      <path d="M828 128 C 832 168 862 206 905 210"/>
+      <path d="M1040 74 C 1080 94 1098 114 1104 138"/>
+      <path d="M1009 206 C 1050 198 1086 182 1100 168"/>
+      <path d="M1024 148 C 1044 148 1064 146 1088 148"/>
+    </g>
+
+    <g>
+      <rect x="780" y="78" width="96" height="50" rx="12" fill="#ffffff" stroke="#c9bfb5" stroke-width="1.4"/>
+      <rect x="796" y="94" width="34" height="5" rx="2.5" fill="#8a817c"/>
+      <rect x="796" y="106" width="52" height="4" rx="2" fill="#d8d0c7"/>
+    </g>
+    <g>
+      <rect x="950" y="52" width="90" height="38" rx="11" fill="#8a817c"/>
+      <rect x="966" y="65" width="42" height="5" rx="2.5" fill="#f8f5f2"/>
+      <rect x="966" y="76" width="26" height="4" rx="2" fill="#e6dfd8"/>
+    </g>
+    <g>
+      <rect x="905" y="186" width="104" height="48" rx="12" fill="#ffffff" stroke="#c9bfb5" stroke-width="1.4"/>
+      <rect x="921" y="201" width="30" height="5" rx="2.5" fill="#5d554f"/>
+      <rect x="921" y="213" width="54" height="4" rx="2" fill="#d8d0c7"/>
+    </g>
+    <circle cx="1108" cy="150" r="16" fill="#ffffff" stroke="#9d938a" stroke-width="2"/>
+    <circle cx="1108" cy="150" r="5" fill="#8a817c"/>
+    <circle cx="1024" cy="148" r="6" fill="#3f3b38"/>
+    <circle cx="872" cy="152" r="4" fill="#b7ada3"/>
+
+    <rect x="72" y="70" width="44" height="4" rx="2" fill="#8a817c"/>
+    <text x="68" y="172" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="10" fill="#2b2724">VENS</text>
+    <text x="72" y="222" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="7" fill="#6b625b">AI PRODUCT BUILDER</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="none" stroke="#dcd5cd" stroke-width="2"/>
+</svg>
