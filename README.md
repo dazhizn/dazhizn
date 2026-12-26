@@ -98,61 +98,9 @@ AI-assisted development is how I ship. I use **WorkBuddy** as my main AI workspa
 
 ### 🚀 Featured Projects
 
-Three open-source Obsidian plugins I design, build, and maintain — each one shaped by a real content or knowledge-work problem.
-
-#### 🖼️ JXG GPT Image Creator
-
-<p>
-  <img src="https://img.shields.io/badge/version-2.0.9-8a817c?style=flat-square&labelColor=3f3b38" alt="Version 2.0.9" />
-  <img src="https://img.shields.io/badge/license-Apache--2.0-8a817c?style=flat-square&labelColor=3f3b38" alt="License Apache 2.0" />
-  <img src="https://img.shields.io/badge/Obsidian-%E2%89%A51.7.2-8a817c?style=flat-square&labelColor=3f3b38" alt="Obsidian 1.7.2 or later" />
-</p>
-
-<a href="https://github.com/dazhizn/jxgai-image-creator">
-  <img src="assets/projects/jxg-gpt-image-creator.png" width="420" alt="JXG GPT Image Creator editing panel in Obsidian" />
-</a>
-
-Generate and edit images with GPT Image without leaving Obsidian: prompt from the sidebar or from selected text, preview the result, save it to the vault, and insert it into the current note.
-
-`TypeScript` · `Obsidian API` · `OpenAI-compatible image APIs`
-
-[View repository →](https://github.com/dazhizn/jxgai-image-creator)
-
-#### 🗂️ JXG Image Manager
-
-<p>
-  <img src="https://img.shields.io/badge/version-3.0.6-8a817c?style=flat-square&labelColor=3f3b38" alt="Version 3.0.6" />
-  <img src="https://img.shields.io/badge/license-Apache--2.0-8a817c?style=flat-square&labelColor=3f3b38" alt="License Apache 2.0" />
-  <img src="https://img.shields.io/badge/Obsidian-%E2%89%A51.7.2-8a817c?style=flat-square&labelColor=3f3b38" alt="Obsidian 1.7.2 or later" />
-</p>
-
-<a href="https://github.com/dazhizn/jxg-image-manager">
-  <img src="assets/projects/jxg-image-manager.png" width="420" alt="JXG Image Manager image formatting panel in Obsidian" />
-</a>
-
-Turn an Obsidian vault into an organized image library: sort images by category, keyword, and metadata, run batch operations, and insert them into notes with customizable HTML and CSS formatting.
-
-`TypeScript` · `Obsidian API` · `HTML + CSS`
-
-[View repository →](https://github.com/dazhizn/jxg-image-manager)
-
-#### 📝 JXG WeChat Formatter
-
-<p>
-  <img src="https://img.shields.io/badge/version-2.0.3-8a817c?style=flat-square&labelColor=3f3b38" alt="Version 2.0.3" />
-  <img src="https://img.shields.io/badge/license-MIT-8a817c?style=flat-square&labelColor=3f3b38" alt="License MIT" />
-  <img src="https://img.shields.io/badge/Obsidian-%E2%89%A51.14.5-8a817c?style=flat-square&labelColor=3f3b38" alt="Obsidian 1.14.5 or later" />
-</p>
-
-<a href="https://github.com/dazhizn/JXG-Wechat-Formatter">
-  <img src="assets/projects/jxg-wechat-formatter.png" width="420" alt="JXG WeChat Formatter article preview in Obsidian" />
-</a>
-
-Format WeChat Official Account articles with live preview, export knowledge cards, and manage drafts through the official API — all inside Obsidian.
-
-`TypeScript` · `Obsidian API` · `WeChat Official Account API`
-
-[View repository →](https://github.com/dazhizn/JXG-Wechat-Formatter)
+- 🖼️ **[JXG GPT Image Creator](https://github.com/dazhizn/jxgai-image-creator)** — Generate and edit images with GPT Image inside Obsidian.
+- 🗂️ **[JXG Image Manager](https://github.com/dazhizn/jxg-image-manager)** — Organize vault images by category, keyword, and metadata, and insert them with custom HTML + CSS.
+- 📝 **[JXG WeChat Formatter](https://github.com/dazhizn/JXG-Wechat-Formatter)** — Format WeChat Official Account articles, export knowledge cards, and manage drafts in Obsidian.
 
 ---
 
