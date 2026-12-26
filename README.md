@@ -1,30 +1,57 @@
-<p align="center">
-  <img width="900" src="https://cdn.jsdelivr.net/gh/dazhizn/dazhizn@main/assets/header.svg" alt="header">
-</p>
+# VENS
 
-觉醒谷社区主理人 · JxgAI 开发者。深耕 AIGC 与 LLM Agent 实战落地，构建高可用智能工作流，持续探索多智能体工程化实践。
+### AI Product Builder
 
+Building AI-powered tools, digital products, and automation workflows.
 
-🚀 **正在深耕**
-- **JxgAI**｜AI模型中转调度平台，聚合多家大模型API，提供轻量化统一调用网关
-- **觉醒谷社区**｜AIGC & Agent 技术交流社区，分享提示词工程、智能体落地实战经验
+## About Me
 
+I come from a background in internet operations, e-commerce, content strategy, and traffic growth.
 
-🛠️ **技术方向**
+Now I focus on building practical AI-powered products and tools.
 
-| 领域 | 技术栈 |
-| ---- | ---- |
-| 后端开发 | Python · FastAPI · Docker |
-| AI业务 | API网关 · LLM Agent · AIGC应用开发 |
+I explore how AI agents, developer tools, and automation workflows can turn ideas into useful products.
 
+## Focus Areas
 
-📎 **链接入口**
-📖 [官方文档](https://docs.51jxg.cc)
+- AI Agents & Automation
+- AI-assisted Development
+- Obsidian Plugin Development
+- Developer Tools
+- Digital Product Building
+- Workflow Design
 
-💬 技术交流、项目合作欢迎邮件联系
+## Featured Projects
 
----
+### JXG GPT Image Creator
 
-### About Me
-Manager of Awakening Valley Community, Developer of JxgAI.
-Focus on practical implementation of AIGC & LLM Agent, build high-availability intelligent workflows and explore multi-agent engineering practice.
+![Version 2.0.9](https://img.shields.io/badge/version-2.0.9-8a817c?style=flat-square&labelColor=3f3b38)
+![License Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-8a817c?style=flat-square&labelColor=3f3b38)
+
+An Obsidian plugin for generating and editing images with GPT Image. Write a prompt in the sidebar, run it from the command palette, or start from selected text in a note — then preview, save to your vault, and insert the result without leaving your notes. Works with the official OpenAI API and any OpenAI-compatible relay.
+
+[Repository](https://github.com/dazhizn/jxgai-image-creator)
+
+### JXG Image Manager
+
+![Version 3.0.6](https://img.shields.io/badge/version-3.0.6-8a817c?style=flat-square&labelColor=3f3b38)
+![License Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-8a817c?style=flat-square&labelColor=3f3b38)
+
+An Obsidian plugin for keeping image libraries organized. Sort images by category, keyword, and metadata, then insert them into notes with customizable HTML and CSS formatting.
+
+[Repository](https://github.com/dazhizn/jxg-image-manager)
+
+### JXG WeChat Formatter
+
+![Version 2.0.3](https://img.shields.io/badge/version-2.0.3-8a817c?style=flat-square&labelColor=3f3b38)
+![License MIT](https://img.shields.io/badge/license-MIT-8a817c?style=flat-square&labelColor=3f3b38)
+
+An Obsidian workspace for WeChat Official Account content. Format Markdown articles with live preview, export knowledge cards, and manage draft-box workflows through the official API.
+
+[Repository](https://github.com/dazhizn/JXG-Wechat-Formatter)
+
+## Brand
+
+**JXG · 觉醒谷**
+
+Building useful things with AI.
