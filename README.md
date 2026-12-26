@@ -12,7 +12,7 @@
 
 ---
 
-### 01 · About
+### 👋 About
 
 **VENS — AI Product Builder**
 
@@ -22,7 +22,7 @@ Building independently under **JXG · 觉醒谷**.
 
 ---
 
-### 02 · Currently Building
+### 🔭 Currently Building
 
 - **AI-powered tools** — practical applications for image creation, content workflows, and knowledge management.
 - **Obsidian ecosystem** — developing and improving plugins that extend everyday workflows.
@@ -30,27 +30,23 @@ Building independently under **JXG · 觉醒谷**.
 
 ---
 
-### 03 · Tech Stack
+### 🛠️ Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-2B2724?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-2B2724?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Node.js-2B2724?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Git-2B2724?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-2B2724?style=for-the-badge&logo=github&logoColor=E8DFD3" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Obsidian-2B2724?style=for-the-badge&logo=obsidian&logoColor=7C3AED" alt="Obsidian" />
-  <img src="https://img.shields.io/badge/Markdown-2B2724?style=for-the-badge&logo=markdown&logoColor=E8DFD3" alt="Markdown" />
-  <img src="https://img.shields.io/badge/Docker-2B2724?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
 </p>
 
 ---
 
-### 04 · AI-assisted Development
+### ✨ AI-assisted Development
 
 Using AI to accelerate product development — from idea exploration and task planning to code generation, testing, and release.
 
 ---
 
-### 05 · Featured Projects
+### 🚀 Featured Projects
 
 - **JXG GPT Image Creator** — Generate and edit AI images directly in Obsidian.
 - **JXG Image Manager** — Organize and manage images across your Obsidian vault.
