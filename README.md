@@ -12,46 +12,46 @@
 
 ---
 
-### <sub>01</sub>&nbsp; About me
+### 01 · About
 
-From internet operations, e-commerce, content strategy, and traffic growth to AI product building.
+**VENS — AI Product Builder**
 
-I turn hands-on operational experience into practical AI tools and digital products — as **VENS** (大智), under the independent brand **JXG · 觉醒谷**.
+I build practical AI tools and digital products, combining hands-on experience in internet operations, e-commerce, and content growth.
 
----
-
-### <sub>02</sub>&nbsp; Currently building
-
-- **JXG Obsidian plugins** — maintaining GPT Image Creator, Image Manager, and WeChat Formatter.
-- **AI-powered tools** — bringing image generation, editing, and content automation into everyday knowledge work.
-- **AI agent workflows** — turning real operational needs into small, working software products.
+Building independently under **JXG · 觉醒谷**.
 
 ---
 
-### <sub>03</sub>&nbsp; Tech stack
+### 02 · Currently Building
+
+- **AI-powered tools** — practical applications for image creation, content workflows, and knowledge management.
+- **Obsidian ecosystem** — developing and improving plugins that extend everyday workflows.
+- **AI agent workflows** — turning real-world needs into useful, focused software products.
+
+---
+
+### 03 · Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Java-2B2724?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-2B2724?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-2B2724?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vue.js-2B2724?style=for-the-badge&logo=vuedotjs&logoColor=41B883" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Node.js-2B2724?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Git-2B2724?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-2B2724?style=for-the-badge&logo=github&logoColor=E8DFD3" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Obsidian-2B2724?style=for-the-badge&logo=obsidian&logoColor=7C3AED" alt="Obsidian" />
+  <img src="https://img.shields.io/badge/Markdown-2B2724?style=for-the-badge&logo=markdown&logoColor=E8DFD3" alt="Markdown" />
   <img src="https://img.shields.io/badge/Docker-2B2724?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
 </p>
 
 ---
 
-### <sub>04</sub>&nbsp; AI-assisted development
+### 04 · AI-assisted Development
 
-I use AI as a development partner: breaking product ideas into tasks, planning with agents, generating and reviewing code, testing inside Obsidian, and shipping focused releases.
-
-<p>
-  <code>AI Agents</code> · <code>AI-assisted Development</code> · <code>Vibe Coding</code>
-</p>
+Using AI to accelerate product development — from idea exploration and task planning to code generation, testing, and release.
 
 ---
 
-### <sub>05</sub>&nbsp; Featured projects
+### 05 · Featured Projects
 
-- **JXG GPT Image Creator** — Generate and edit images with GPT Image inside Obsidian.
-- **JXG Image Manager** — Organize vault images by category, keyword, and metadata.
-- **JXG WeChat Formatter** — Format WeChat articles, export knowledge cards, manage drafts.
+- **JXG GPT Image Creator** — Generate and edit AI images directly in Obsidian.
+- **JXG Image Manager** — Organize and manage images across your Obsidian vault.
+- **JXG WeChat Formatter** — Format and prepare WeChat articles with a streamlined writing workflow.
