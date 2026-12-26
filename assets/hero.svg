@@ -5,6 +5,32 @@
     </clipPath>
   </defs>
 
+  <style>
+    .flow{fill:none;stroke:#C98A5A;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:10 90;animation:flow 5.2s linear infinite}
+    .f2{animation-duration:6.4s;animation-delay:-1.8s}
+    .f3{animation-duration:5.8s;animation-delay:-3.1s}
+    .f4{animation-duration:6.8s;animation-delay:-0.7s}
+    .f5{animation-duration:5s;animation-delay:-2.4s}
+    @keyframes flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+    .float{animation:floaty 5.4s ease-in-out infinite}
+    .fa{animation-duration:5.4s}
+    .fb{animation-duration:6.4s;animation-delay:-1.6s}
+    .fc{animation-duration:4.9s;animation-delay:-3s}
+    @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    .ping{transform-box:fill-box;transform-origin:center;animation:ping 2.8s ease-out infinite}
+    @keyframes ping{0%{transform:scale(1);opacity:.75}70%{transform:scale(2.2);opacity:0}100%{transform:scale(2.2);opacity:0}}
+    .core{animation:breathe 2.8s ease-in-out infinite}
+    @keyframes breathe{0%,100%{opacity:1}50%{opacity:.5}}
+    .orbit{transform-origin:158px 100px;animation:spin 24s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .p{opacity:0;animation:rise 8s ease-in-out infinite}
+    .p1{animation-duration:7.4s;animation-delay:-1.5s}
+    .p2{animation-duration:9.2s;animation-delay:-4.2s}
+    .p3{animation-duration:8.1s;animation-delay:-6.6s}
+    @keyframes rise{0%{transform:translate(0,0);opacity:0}18%{opacity:.75}55%{transform:translate(6px,-60px);opacity:.9}82%{opacity:.25}100%{transform:translate(-4px,-120px);opacity:0}}
+    @media (prefers-reduced-motion: reduce){.flow,.float,.ping,.core,.orbit,.p{animation:none}.p{opacity:0}}
+  </style>
+
   <g clip-path="url(#frame)">
     <rect width="1200" height="300" fill="#221F1C"/>
 
@@ -28,22 +54,54 @@
         <path d="M160 100 C 190 100 218 98 246 100"/>
       </g>
       <g>
-        <rect x="76" y="62" width="72" height="38" rx="9" fill="#2F2A25" stroke="#5A4F45" stroke-width="1.2"/>
-        <rect x="88" y="74" width="28" height="4" rx="2" fill="#C98A5A"/>
-        <rect x="88" y="84" width="42" height="3" rx="1.5" fill="#6A5D50"/>
+        <path class="flow f1" pathLength="100" d="M74 82 C 104 82 114 46 146 46"/>
+        <path class="flow f2" pathLength="100" d="M42 104 C 46 142 76 170 114 172"/>
+        <path class="flow f3" pathLength="100" d="M208 44 C 242 62 258 82 262 104"/>
+        <path class="flow f4" pathLength="100" d="M204 172 C 238 164 262 146 272 128"/>
+        <path class="flow f5" pathLength="100" d="M160 100 C 190 100 218 98 246 100"/>
+      </g>
 
-        <rect x="196" y="28" width="66" height="30" rx="8" fill="#A9673F"/>
-        <rect x="208" y="38" width="30" height="4" rx="2" fill="#FBF3EB"/>
-        <rect x="208" y="47" width="20" height="3" rx="1.5" fill="#E2B48F"/>
+      <g class="orbit">
+        <circle cx="206" cy="100" r="2.2" fill="#D8A87E"/>
+      </g>
 
-        <rect x="128" y="146" width="80" height="38" rx="9" fill="#2F2A25" stroke="#5A4F45" stroke-width="1.2"/>
-        <rect x="140" y="158" width="24" height="4" rx="2" fill="#E8DFD3"/>
-        <rect x="140" y="168" width="44" height="3" rx="1.5" fill="#6A5D50"/>
+      <g>
+        <g class="float fa">
+          <rect x="76" y="62" width="72" height="38" rx="9" fill="#2F2A25" stroke="#5A4F45" stroke-width="1.2"/>
+          <rect x="88" y="74" width="28" height="4" rx="2" fill="#C98A5A"/>
+          <rect x="88" y="84" width="42" height="3" rx="1.5" fill="#6A5D50"/>
+        </g>
 
+        <g class="float fb">
+          <rect x="196" y="28" width="66" height="30" rx="8" fill="#A9673F"/>
+          <rect x="208" y="38" width="30" height="4" rx="2" fill="#FBF3EB"/>
+          <rect x="208" y="47" width="20" height="3" rx="1.5" fill="#E2B48F"/>
+        </g>
+
+        <g class="float fc">
+          <rect x="128" y="146" width="80" height="38" rx="9" fill="#2F2A25" stroke="#5A4F45" stroke-width="1.2"/>
+          <rect x="140" y="158" width="24" height="4" rx="2" fill="#E8DFD3"/>
+          <rect x="140" y="168" width="44" height="3" rx="1.5" fill="#6A5D50"/>
+        </g>
+
+        <circle class="ping" cx="266" cy="100" r="12" fill="none" stroke="#C98A5A" stroke-width="1.4"/>
         <circle cx="266" cy="100" r="12" fill="#221F1C" stroke="#C98A5A" stroke-width="2"/>
-        <circle cx="266" cy="100" r="4" fill="#C98A5A"/>
+        <circle class="core" cx="266" cy="100" r="4" fill="#C98A5A"/>
         <circle cx="200" cy="98" r="5" fill="#F8F4ED"/>
         <circle cx="74" cy="82" r="3.5" fill="#8A7868"/>
+
+        <g class="p p1">
+          <circle cx="44" cy="182" r="1.8" fill="#C98A5A"/>
+          <circle cx="44" cy="182" r="3.8" fill="#C98A5A" opacity=".22"/>
+        </g>
+        <g class="p p2">
+          <circle cx="278" cy="176" r="1.4" fill="#D8A87E"/>
+          <circle cx="278" cy="176" r="3" fill="#D8A87E" opacity=".2"/>
+        </g>
+        <g class="p p3">
+          <circle cx="102" cy="118" r="1.6" fill="#C98A5A"/>
+          <circle cx="102" cy="118" r="3.2" fill="#C98A5A" opacity=".18"/>
+        </g>
       </g>
     </g>
   </g>
